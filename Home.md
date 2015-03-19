@@ -14,11 +14,15 @@
 
 **1.テンプレートキット一式 ダウンロード**
 
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/1_mak.jpg)
+
 ファイル一式ダウンロードします。
 * https://github.com/megumiteam/mak
 
 
 **2.配信元となるWordPressサイトに【wp-rest-api-kit】プラグインをインストール**
+
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/2_mak.jpg)
 
 先ほどダウンロードしたファイル内の【wp-rest-api-kit】をWordPressサイトのプラグインに新規追加でアップロードします。
 
@@ -28,17 +32,23 @@
 
 **3.インストールしたプラグイン【wp-rest-api-kit】を有効化**
 
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/3_mak.jpg)
+
 ダッシュボード→プラグイン→wp-rest-api-kit→有効化します。
 * http://example.com/wp-admin/plugins.php
 
 
 **4.配信先のURLを指定**
 
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/4_mak.jpg)
+
 ダッシュボード→設定→WP Rest API Kit 設定に移動し、【Destination URL】部分に配信先のURLを記入し保存します。
 * http://example.com/wp-admin/options-general.php?page=wp-rest-api-kit
 
 
 **5.配信元となるWordPressサイトに【JSON REST API (WP API)】プラグインをインストール**
+
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/5_mak.jpg)
 
 【JSON REST API (WP API)】プラグインはここからダウンロードします。
 * http://example.com/wp-admin/plugin-install.php?tab=search&s=JSON+REST+API+%28WP+API%29
@@ -107,6 +117,8 @@ https://github.com/banjo006/banjo006.github.io
 
 
 **11.配信元のWordPressサイトのパーマリンク設定**
+
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/11_mak.jpg)
 
 ダッシュボード→設定→パーマリンク設定に移動し、パーマリンクの設定を【数字ベース】に変更して保存します。
 * http://example.com/wp-admin/options-permalink.php
