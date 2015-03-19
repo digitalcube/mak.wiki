@@ -1,25 +1,24 @@
 #必要なアカウント
 
-## Media Assembly Kit Template Tool
-https://github.com/Webnist/mak
+**Media Assembly Kit Template Tool**
+* https://github.com/Webnist/mak
 
-## 配信元サイト(WordPress)
-http://example.com/
+**配信元サイト(WordPress)**
+* http://example.com/
 
-## 配信先サイト(今回はGitHub Pageを利用してます)
-http://example.github.io./
+**配信先サイト(今回はGitHub Pageを利用してます)**
+* http://example.github.io./
 
 
-メディア構築の流れ
+#メディア構築の流れ
 
-## 1.テンプレートキット一式 ダウンロード
+**1.テンプレートキット一式 ダウンロード**
 
 ファイル一式ダウンロードします。
-https://github.com/megumiteam/mak
+* https://github.com/megumiteam/mak
 
 
-
-## 2.配信元となるWordPressサイトに【wp-rest-api-kit】プラグインをインストール
+**2.配信元となるWordPressサイトに【wp-rest-api-kit】プラグインをインストール**
 
 先ほどダウンロードしたファイル内の【wp-rest-api-kit】をWordPressサイトのプラグインに新規追加でアップロードします。
 
@@ -27,32 +26,27 @@ https://github.com/megumiteam/mak
 * プラグイン新規追加画面 ： http://example.com/wp-admin/plugin-install.php?tab=upload
 
 
-
-## 3.インストールしたプラグイン【wp-rest-api-kit】を有効化。
+**3.インストールしたプラグイン【wp-rest-api-kit】を有効化**
 
 ダッシュボード→プラグイン→wp-rest-api-kit→有効化します。
-http://example.com/wp-admin/plugins.php
+* http://example.com/wp-admin/plugins.php
 
 
+**4.配信先のURLを指定**
 
-## 4.配信先のURLを指定
-
-ダッシュボード→設定→WP Rest API Kit 設定に移動し、
-【Destination URL】部分に配信先のURLを記入し保存します。
-http://example.com/wp-admin/options-general.php?page=wp-rest-api-kit
+ダッシュボード→設定→WP Rest API Kit 設定に移動し、【Destination URL】部分に配信先のURLを記入し保存します。
+* http://example.com/wp-admin/options-general.php?page=wp-rest-api-kit
 
 
-
-## 5.配信元となるWordPressサイトに【JSON REST API (WP API)】プラグインをインストール
+**5.配信元となるWordPressサイトに【JSON REST API (WP API)】プラグインをインストール**
 
 【JSON REST API (WP API)】プラグインはここからダウンロードします。
-http://example.com/wp-admin/plugin-install.php?tab=search&s=JSON+REST+API+%28WP+API%29
+* http://example.com/wp-admin/plugin-install.php?tab=search&s=JSON+REST+API+%28WP+API%29
 
 インストールしたら有効化します。
 
 
-
-## 6.【proxy.html】の編集
+**6.【proxy.html】の編集**
 
 1.でダウンロードしたテンプレートキット一式ファイル内、
 lib/cors/proxy.html を開きます。
@@ -62,18 +56,16 @@ lib/cors/proxy.html を開きます。
 <script src="//cdn.rawgit.com/jpillora/xdomain/0.6.17/dist/xdomain.min.js" data-master="http://example.com "></script>
 ```
 
-【http://example.com】の部分を配信先のURL(http://example.github.io./) へ変更し保存します。
+【 http://example.com 】の部分を配信先のURL(http://example.github.io./) へ変更し保存します。
 
 
-
-## 7.【proxy.html】を配信元サイトへアップロード
-http://example.com/proxy.html
+**7.【proxy.html】を配信元サイトへアップロード**
 
 6.で編集した【proxy.html】を配信元のWordPressドメイン直下にアップロードします。
+* http://example.com/proxy.html
 
 
-
-## 8.【mak-config.js】の編集
+**8.【mak-config.js】の編集**
 
 1.でダウンロードしたテンプレートキット一式ファイル内、
 app/mak-config.js を開きます。
@@ -91,12 +83,10 @@ menu_id: 'primary'
 
 })(window, window.angular);
 ```
-
-【http://master.example.org/】の部分を配信元サイト(http://example.com/)へ変更し保存します。
-
+【 http://master.example.org/ 】の部分を配信元サイト【 http://example.com/ 】へ変更し保存します。
 
 
-## 9.【index.html】の編集
+**9.【index.html】の編集**
 
 1.でダウンロードしたテンプレートキット一式ファイル内、
 demo/index.html を開きます。
@@ -104,30 +94,25 @@ demo/index.html を開きます。
 ```
 <script src="//cdn.rawgit.com/jpillora/xdomain/0.6.17/dist/xdomain.min.js" slave="http://master.example.com/proxy.html "></script>
 ```
-
-【http://master.example.com/】を配信元のURL(http://example.com/) に変更し保存します。
-
+【 http://master.example.com/ 】を配信元のURL【 http://example.com/ 】に変更し保存します。
 
 
-## 10.配信先サイトへプッシュ
+**10.配信先サイトへプッシュ**
 
 1.でダウンロードしたテンプレートキット一式ファイル内、
-【app】ファイルと【demo】ファイル内のファイルを配信先サイトへ【http://example.github.io./】 へプッシュします。
+【app】ファイルと【demo】ファイル内のファイルを配信先サイトへ【 http://example.github.io./ 】 へプッシュします。
 
 * ファイルの階層はこれを参考にして下さい。
 https://github.com/banjo006/banjo006.github.io
 
 
-
-## 11.配信元のWordPressサイトのパーマリンク設定
+**11.配信元のWordPressサイトのパーマリンク設定**
 
 ダッシュボード→設定→パーマリンク設定に移動し、パーマリンクの設定を【数字ベース】に変更して保存します。
-http://example.com/wp-admin/options-permalink.php
+* http://example.com/wp-admin/options-permalink.php
 
 
+**12.配信先サイトへアクセス**
 
-## 12.配信先サイトへアクセス
-
-配信先のサイト【http://example.github.io./】へアクセスします。
+配信先のサイト【 http://example.github.io./ 】へアクセスします。
 配信元のサイトの情報が表示させているのが確認出来ます。
-
