@@ -32,7 +32,7 @@
 
 **3.インストールしたプラグイン【Media Assembly Kit】を有効化**
 
-![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/3_mak.jpg)
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/3_mak.png)
 
 ダッシュボード→プラグイン→Media Assembly Kit→有効化します。
 * http://example.com/wp-admin/plugins.php
@@ -40,7 +40,7 @@
 
 **4.配信先のURLを指定**
 
-![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/4_mak1.jpg)
+![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/4_mak1.png)
 
 ダッシュボード→設定→Media Assembly Kit 設定に移動し、【Destination URL】部分に配信先のURLを記入し保存します。
 * http://example.com/wp-admin/options-general.php?page=media-assembly-kit
