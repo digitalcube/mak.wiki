@@ -1,13 +1,13 @@
 #必要なアカウント
 
 **Media Assembly Kit Template Tool**
-* https://github.com/Webnist/mak
+* https://github.com/megumiteam/mak
 
 **配信元サイト(WordPress)**
 * http://example.com/
 
 **配信先サイト(今回はGitHub Pageを利用してます)**
-* http://example.github.io./
+* http://example.github.io/
 
 
 #メディア構築の流れ
