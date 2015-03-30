@@ -109,7 +109,7 @@ demo/index.html を開きます。
 
 **10.配信先サイトへプッシュ**
 
-![](http://banjo01.megumi-demo.org/wp-content/uploads/2015/03/10_mak.jpg)
+![](http://banjo006.net/wp-content/uploads/2015/03/finder.png)
 
 1.でダウンロードしたテンプレートキット一式ファイル内、
 【app】ファイルと【demo】ファイル内のファイルを配信先サイトへ【 http://example.github.io/ 】 へプッシュします。
