@@ -42,7 +42,7 @@
 
 ![](http://banjo006.net/wp-content/uploads/2015/03/mak_setting1.png)
 
-ダッシュボード→設定→Media Assembly Kit 設定に移動し、【Destination URL】部分に配信先のURLを記入し保存します。
+ダッシュボード→設定→Media Assembly Kit 設定に移動し、【Access-Control-Allow-Origin URL】と【Destination URL】部分に配信先のURLを記入し保存します。
 * http://example.com/wp-admin/options-general.php?page=media-assembly-kit
 
 
